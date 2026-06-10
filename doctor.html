@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Syria - Doctor</title>
+
+    <!-- font awesome cdn link  -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- custom css file link  -->
+     
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+    <!-- header navbar section start  -->
+
+    <header>
+              
+            <div class="logo-container">
+                <a href="home.html"><img src="./images/logo.png" alt="Website Logo" class="logo"></a>
+                <a  href="home.html" class="logo" ><span>H</span>ospital <span>S</span>yria </a>
+            </div>
+        
+        <!-- logo name  -->
+       
+        <!-- navbar link  -->
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">home</a></li>
+                <li><a href="doctor.html">doctor</a></li>
+                <li><a href="ambulance.html">ambulance</a></li>
+                <li><a href="Patients.html">Patients</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    </br>
+     </br>
+    <!-- header navbar section end  -->
+
+    <!-- home section start  -->
+
+    <section id="doctor" class="doctor">
+
+        <div class="row">
+            
+            <!-- home images  -->
+            <div class="images">
+                
+                <img src="./images/do.jpg" alt="">
+                
+            </div>
+
+            <!-- home heading  -->
+            <div class="content" dir="rtl">
+                <h1 dir="ltr"><span>Doctor</span>  <span></span></h1>
+                <p> يضم المشفى فريقًا من نخبة الأطباء المتخصصين في مختلف المجالات الطبية، يعملون بروح الفريق لتوفير أفضل رعاية صحية للمرضى.</p>
+                
+                <a><button  id="button1" class="button" onclick="showdoctor()">read more</button></a>
+               
+            </div>
+            
+        </div>
+       
+        <div id="readmore" class="content">
+            <nav >
+                <ul id="ul1">
+                    <p id="t1"></p>
+                    <li id="1"></li>
+                    <p id="t2"></p>
+                    <li id="2"></li>
+                    <p id="t3"></p>
+                    <li id="3"></li>
+                    <p id="t4"></p>
+                    <li id="4"></li>
+                </br>
+                </ul>
+               
+            </nav> 
+           
+        </div>
+    </br>
+    <div class="content1" dir="rtl">
+        <h1 id="h1"> الكادر الطبي في المستشفى: </h1>
+        <p id="c-p">نحن نفخر بفريقنا الطبي المتخصص الذي يعمل على تقديم أفضل مستويات الرعاية الصحية للمرضى. يتألف فريقنا من:</p>
+        </br>
+        <h1 id="h1"> عدد الأطباء  : </h1>
+        <p id="c-p">لدينا مجموعة متميزة من الأطباء ذوي الخبرة في مختلف التخصصات الطبية.</p>
+     
+     
+    
+    
+    
+    </div>
+
+
+    
+        <div class="image-container" id="imageContainer">
+            
+            <div class="image-item" onclick="showText('الاسم: د. أحمد يوسف -   التخصص: أمراض القلب    -       الخبرة: 12 سنة      -     العمل الحالي: يعمل في قسم أمراض القلب   .            المؤهلات: حاصل على شهادة الدكتوراه في طب القلب من جامعة القاهرة.            اللغات: العربية والإنجليزية.')">
+                 <img src="images/do1.webp" alt="Image 1" class="image">
+            
+            </div>
+            
+            <div class="image-item" onclick="showText(' الاسم: د. سارة عبد الرحمن   -         التخصص: طب الأطفال       -     الخبرة: 8 سنوات        -    العمل الحالي: تعمل كأخصائية طب أطفال    .      -      المؤهلات: ماجستير في طب الأطفال من جامعة الملك سعود.    -        اللغات: العربية والإنجليزية. ')">
+                 <img src="images/do2.webp" alt="Image 2" class="image">
+            </div>
+           
+            <div class="image-item" onclick="showText(' الاسم: د. سوسن صالح     -       التخصص: الجراحة العامة      -      الخبرة: 15 سنة      -      العمل الحالي: تعمل كاستشارية جراحة عامة    .    -    المؤهلات: شهادة البورد في الجراحة العامة من جامعة أكسفورد.       -     اللغات: العربية والإنجليزية. ')">
+               <img src="images/doctor-2.jpg" alt="Image 3" class="image">
+            </div>
+            <div class="image-item" onclick="showText(' الاسم: د. أحمد منصور    -        التخصص: طب العيون      -      الخبرة: 10 سنوات    -        المؤهلات: حاصل على شهادة الدكتوراه في طب وجراحة العيون من جامعة عين شمس.      -      مكان العمل: يعمل في قسم طب العيون    .    -        اللغات: العربية والإنجليزية.       -     معلومات إضافية: متخصص في عمليات تصحيح النظر بالليزر وإدارة حالات المياه البيضاء. ')">
+                <img src="images/doctor-3.jpg" alt="Image 4" class="image">
+            </div>
+            <div class="image-item" onclick="showText('الاسم: د. خالد عبد الله   -         التخصص: طب الأعصاب        -    الخبرة: 15 سنة      -      المؤهلات: زمالة الكلية الملكية للأطباء في طب الأعصاب من لندن.     -       مكان العمل: يعمل في قسم الأعصاب    .  -         اللغات: العربية والإنجليزية.     -       معلومات إضافية: متخصص في علاج الصرع واضطرابات الحركة مثل مرض باركنسون.')">
+                <img src="images/do3.webp" alt="Image 4" class="image">
+            </div>
+            <div class="image-item" onclick="showText('الاسم: د. ليلى الكيلاني    -       التخصص: طب النساء والتوليد      -      الخبرة: 12 سنة      -      المؤهلات: شهادة البورد العربي في طب النساء والتوليد، وماجستير في الطب الجنيني من جامعة الملك عبد العزيز.     -      مكان العمل: تعمل  في  الأمومة والطفولة.    -       اللغات: العربية والفرنسية.     -       معلومات إضافية: متخصصة في حالات الحمل عالي الخطورة وعلاج العقم.')">
+                <img src="images/do4.webp" alt="Image 4" class="image">
+               
+            </div>
+            
+            
+                
+        </div>
+        <div id="textContainer">.اضغط على صورة لعرض  التفاصيل عن الدكتور</div>
+        </br>
+
+        <div class="content1" dir="rtl">
+            <h1 id="h1">   المساعدون الطبيون: </h1>
+            <p id="c-p">يعمل بجانب كل طبيب فريق من المساعدين المؤهلين لدعم العمل الطبي وضمان تقديم الرعاية بكفاءة عالية.</p>
+            </br>
+            <h1 id="h1">    عدد الممرضين: </h1>
+            <p id="c-p">يضم المستشفى طاقمًا تمريضيًا كبيرًا يتميز بالكفاءة والخبرة، ويعملون في جميع الأقسام لتلبية احتياجات المرضى، بما في ذلك الطوارئ والعناية المركزة والجناح العام.</p>
+        </br>
+        </div>
+
+
+    </section>
+    <section class="footer">
+
+        <div class="box">
+            
+            <a href="home.html"><h2 class="logo1"><span>H</span>ospital <span>S</span>yria</h2></a>
+            <a href="home.html" id="logo-a"><img src="./images/logo.png" alt="Website Logo" class="footer-logo"></a>
+      
+        </div>
+
+        <div class="box">
+            <h2 class="logo1"><span>S</span>hare</h2>
+
+            <a href="#">facebook</a>
+            <a href="#">twitter</a>
+            <a href="#">instagram</a>
+        </div>
+
+        <div class="box">
+            <h2 class="logo1"><span>L</span>inks</h2>
+
+            <li><a href="home.html">home</a></li>
+            <li><a href="doctor.html">doctor</a></li>
+            <li><a href="ambulance.html">ambulance</a></li>
+            <li><a href="Patients.html">Patients</a></li>
+                
+        </div>
+
+
+        <h1 class="credit"> all right reserved.</h1>
+    </section>
+
+
+    <!-- footer section end  -->
+    
+
+
+
+
+    <!-- jquery cdn link  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- custom js file link  -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,852 @@
+
+
+
+.logo {
+  width: 50px; 
+  height: 50px; 
+  object-fit: contain; 
+}
+
+.image-item {
+  flex: 0 0 auto;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+.image-item img {
+  width: 300px; 
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-item img:hover {
+  transform: scale(1.05); /* تكبير الصورة عند المرور بالفأرة */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#textContainer {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #333;
+  text-align: center;
+  min-height: 50px; /* لضمان مساحة ثابتة للنص */
+}
+
+/* scroll*/
+.image-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x ;
+  width: 310px;
+  height: 300px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  position: relative;
+  left: 32%; 
+  
+  
+}
+
+
+
+
+
+
+.image {
+  
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  object-fit:cover;
+  scroll-snap-align: center;
+  border-right: 2px solid #f0f0f0;
+}
+
+
+.image:last-child {
+  border-right: none;
+}
+#readmore1 {
+  padding: 20px;
+  background-color: #ffffff;
+  display: none; 
+  flex-grow: 1; /* سيملأ الفراغ المتبقي */
+  overflow-y: auto; 
+}
+
+#readmore {
+  padding: 20px;
+  background-color: #ffffff;
+  display: none; 
+  flex-grow: 1; /* سيملأ الفراغ المتبقي */
+  overflow-y: auto; 
+}
+
+#readmore1.visible {
+  display: block;
+}
+/* الحاوية تصبح مرئية عند الضغط على الزر */
+
+
+#readmore.visible {
+  display: block;
+}
+#ul1 {
+  list-style-type: none; 
+}
+#ul111 {
+  list-style-type: none; 
+  
+  font-size: large;
+  color: var(--black)
+}
+ /* google font   */
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+  /* root color  */
+  :root{
+    --blue:#0188df;
+    --black:#444d53;
+    --wight:#fff;
+  }
+
+  
+  *{
+    font-family: "Roboto", sans-serif;
+    margin: 0; padding: 0;
+    text-decoration: none;
+    text-transform: capitalize;
+    outline: none;
+    box-sizing: border-box;
+    transition: all linear .2s;
+  }
+
+  html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+  }
+
+  .content{
+    margin: 20px;
+  }
+  .content1{
+    margin-right: 102px;
+    font-size:large;
+
+  }
+  #h1{
+color:var(--blue);
+  }
+  #c-p{
+    
+    margin-top: 5px;
+    
+  }
+
+  #ul{
+   margin-right: 70px;
+   margin-top: 10px;
+  }
+  #ul11{
+    font-size: medium;
+    margin-right: 100px;
+    margin-top: 10px;
+   
+   }
+  #span{
+    color: rgb(77, 129, 226);
+    font-weight: 333;
+    font-size: 20px;
+  }
+  #span1{
+    color: rgb(10, 67, 172);
+    font-weight: 333;
+    font-size: 22px;
+  }
+
+
+ .button{
+    height: 4rem;
+    width: 15rem;
+    background: var(--blue);
+    color: var(--wight);
+    font-size: 1.7rem;
+    text-transform: capitalize;
+    border-radius: .5rem;
+    cursor: pointer;
+    margin: 1rem 0;
+    border: .1rem solid var(--blue);
+ }
+
+ .button:hover{
+    border: .1rem solid var(--blue);
+    background: var(--wight);
+    color: var(--blue);
+    letter-spacing: .2rem;
+ }
+
+
+.heading{
+    text-align: center;
+    font-size: 4rem;
+    padding: 1rem;
+    padding-top: 8rem;
+    color: var(--blue);
+    letter-spacing: .1rem;
+}
+
+.title{
+    text-align: center;
+    padding: 0rem 1rem;
+    font-size: 2.5rem;
+    color: var(--black);
+    font-weight: 300;
+}
+
+
+
+
+
+  header{
+    width: 100%;
+    background: var(--wight);
+    position:fixed;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    z-index: 1000;
+  }
+
+ 
+  header a{
+    color: var(--black);
+  }
+
+  header a:hover{
+    color: var(--blue);
+    
+  }
+
+  header .logo{
+    font-size: 3rem;
+  }
+
+  header .logo span{
+    color: var(--blue);
+  }
+
+  header .menu ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+  }
+
+  header .menu ul li{
+    margin: 0 1rem;
+    padding-top: 30px;
+  }
+
+  header .menu ul li a{
+    font-size: 2rem;
+    color: var(--black);
+  }
+
+  header .menu ul li a:hover{
+    color: var(--blue);
+    font-size: 2.2em;
+  }
+
+ header .fa-bars{
+    font-size: 3rem;
+    color: var(--blue);
+    cursor: pointer;
+    display: none;
+ }
+
+ header .fa-times{
+    transform: rotate(180deg);
+ }
+
+
+ .header-active{
+    top: 0;
+    width: 100%;
+    box-shadow: .1rem .3rem rgba(0,0,0,.3);
+ }
+
+
+
+  
+
+  
+
+  .home{
+    min-height: 100vh;
+    padding-top: 10rem;
+  }
+  .home .row{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 85%;
+    margin: 0 auto;
+  }
+  .home .row .images img{
+    height: 50vh;
+    margin-right: 7.6px;
+  }
+  .home   .images img{
+    height: 76vh;
+    margin-right: 250px;
+  }
+  .home .content h1{
+    font-size: 4rem;
+    color: var(--black);
+  }
+  .home .content h1 span{
+    color: var(--blue);
+  }
+  .home .content p{
+    font-size: 1.9rem;
+    color: var(--black);
+  }
+  .home .content h1 span{
+    color: var(--blue);
+  }
+ 
+
+  .home .content p{
+    font-size: 1.9rem;
+    color: var(--black);
+
+  }
+
+
+
+
+
+
+  .doctor{
+    min-height: 100vh;
+    padding-top: 10rem;
+    
+  }
+  .doctor #p1{
+    text-align: right;
+    margin-right: 30px;
+    color: var(--blue);
+    }
+    .doctor .row{
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      width: 85%;
+      margin: 0 auto;
+    }
+    .doctor .row .images img{
+      height: 50vh;
+      margin-right: 7.6px;
+      
+    }
+    .doctor   .images img{
+      height: 76vh;
+      margin-right: 250px;
+    }
+    .doctor .content h1{
+      font-size: 4rem;
+      color: var(--black);
+    }
+    .doctor .content h1 span{
+      color: var(--blue);
+    }
+    .doctor .content ul{
+      font-size: 2.1rem;
+      color: var(--black);
+      text-align: center;
+    }
+    .doctor .content h1 span{
+      color: var(--blue);
+    }
+    .doctor .content p{
+      font-size: 1.9rem;
+      color: var(--black);
+    }
+    .doctor .content nav p{
+      font-size: 1.9rem;
+      color: var(--black);
+      text-align: center;
+      padding: 50px;
+    }
+#t1{
+  color: var(--blue);
+}
+#t2{
+  color: var(--blue);
+}
+#t3{
+  color: var(--blue);
+}
+#t4{
+  color: var(--blue);
+}
+
+
+
+
+
+  .ambulance{
+    min-height: 100vh;
+    padding-top: 10rem;
+    
+  }
+.ambulance .row{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 85%;
+    margin: 0 auto;
+  }
+  
+  .ambulance .row .images img{
+    height: 50vh;
+    margin-right: 7.6px;
+  }
+  .ambulance   .images img{
+    height: 76vh;
+    margin-right: 250px;
+  }
+  .ambulance .content h1{
+    font-size: 4rem;
+    color: var(--black);
+  }
+  .ambulance .content h1 span{
+    color: var(--blue);  
+  }
+  .ambulance .content p{
+    font-size: 1.9rem;
+    color: var(--black);
+  }
+  .ambulance .content ul{
+    font-size: 2.1rem;
+    color: var(--black); 
+  }
+  .ambulance #h11{
+    text-align: center;
+  }
+  .ambulance #t1{
+    text-align: right;
+    color:  var(--blue);
+    font-size: 2.8rem ;
+  }
+
+
+
+
+
+  .patient{
+    min-height: 100vh;
+    padding-top: 10rem;
+  }
+  .patient .container h1{
+    font-size: 4rem;
+    color: var(--black);
+  }
+  .patient .container p{
+    font-size: 1.9rem;
+    color: var(--black);
+  }
+  .patient .container p{
+    font-size: 1.9rem;
+    color: var(--black);
+
+  }
+  
+  
+  .patient .container {
+  
+    width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  .patient h1 {
+    text-align: center;
+    color: #333;
+   }
+   .patient label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 20px;
+  }
+  .patient input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 20px;
+    
+  }
+  .patient button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+  }
+  .patient button:hover {
+    background-color: #0056b3;
+  }
+  .patient .data-table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 20px;
+  }
+  .patient .data-table th, .data-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+  }
+  .patient .hidden {
+    display: none;
+  }
+
+  
+  
+ 
+
+ .footer{
+  background: var(--black);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 2rem 0;
+ }
+
+ .footer .box{
+  width: 25rem;
+  margin: 2rem;
+  text-align: center;
+  list-style-type: none;
+ }
+
+ .footer .box:nth-child(1){
+  text-align: left;
+ }
+
+
+.footer .box .logo1{
+  padding: 2rem 0;
+  font-size: 3rem;
+  color: var(--wight);
+}
+
+.footer .box .logo1:hover{
+  color: var(--blue);
+}
+
+.footer .box .logo1 span{
+  color: var(--blue);
+}
+
+.footer .box .logo{
+  padding: 2rem 0;
+  font-size: 3rem;
+  color: var(--wight);
+}
+
+.footer .box .logo:hover{
+  color: var(--blue);
+}
+
+.footer .box .logo span{
+  color: var(--blue);
+}
+
+.footer .box p{
+  font-size: 1.5rem;
+  color: var(--wight);
+}
+
+.footer .box a{
+  color: var(--wight);
+  font-size: 2rem;
+  display: block;
+  padding: .2rem 0;
+}
+
+.footer .box a:hover{
+  text-decoration: underline;
+}
+.footer .credit{
+  width: 85%;
+  padding-top: 1rem;
+  font-size: 2rem;
+  color: var(--wight);
+  text-align: center;
+  border-top: .2rem solid var(--wight);
+}
+.footer-logo{
+  width: 120px;
+  height: 120px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+  @media (max-width:768px){
+
+    html{
+        font-size: 55%;
+    }
+    
+    header .fa-bars{
+        display: block;
+    }
+    
+    header .menu{
+       
+        padding-top: 10px;
+        width: 50%;
+        background: var(--wight);
+        display: block  ;
+    }
+    header .menu ul li a:hover{
+       
+      font-size: 2rem;
+      width: 50%;
+      background: var(--wight);
+      
+  } 
+
+    header .menu ul{
+        
+        padding: 1rem 0;
+        
+        
+    }
+
+    header .menu ul li{
+        margin:-1rem 0;
+        width: 100%;
+        text-align: center;
+
+    }
+
+    header .menu ul li a{
+        margin: 10px;
+        font-size: 1.8rem;
+        display: block;
+    }
+
+    header .nav-toggle{
+        top: 5.5rem;
+        opacity: 1;
+    }
+
+    
+
+    .home .row{
+        flex-flow: column;
+    }
+
+    .home .row .content{
+        text-align: center;
+    }
+
+   
+    .home .row .images img{
+        width: 100%;
+    }
+    .image-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x ;
+      width: 300px;
+      height: 300px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      position: relative;
+      left: 19%; 
+    }
+    
+    
+    .doctor .row{
+      flex-flow: column;
+  }
+
+  .doctor .row .content{
+      text-align: center;
+  }
+
+  
+  .doctor .row .images img{
+      width: 100%;
+  }
+
+  .patient .container {
+  
+    width: px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+   .footer .box p{
+    font-size: 1.8rem;
+    color: var(--wight);
+  
+  }
+  .footer-logo{
+    width: 100px;
+    height: 100px;
+  }
+  }
+
+  @media (max-width:500px){
+
+    html{
+        font-size: 50%;
+    }
+    
+    header .fa-bars{
+        display: block;
+    }
+    header .logo-container a{
+      font-size: 2.5rem;
+    }
+    
+    header .menu{
+     
+      padding-top: 10px;
+      width: 50%;
+      background: var(--wight);
+      display: block  ;
+  }
+ 
+
+  header .menu ul{
+      
+      padding: 0.5rem 0;
+      
+      
+  }
+
+  header .menu ul li{
+      margin:-2rem 0;
+      width: 100%;
+      text-align: center;
+
+  }
+
+  header .menu ul li a{
+      margin: 5px;
+      font-size: 1.7rem;
+      display: block;
+  }
+   header .menu ul li a:hover{
+     
+    font-size: 1.9rem;
+    width: 50%;
+    background: var(--wight);
+    
+} 
+    header .nav-toggle{
+        top: 5.0rem;
+        opacity: 1;
+    }
+
+
+    .home .row{
+        flex-flow: column;
+    }
+
+    .home .row .content{
+        text-align: center;
+    }
+
+
+    .home .row .images img{
+        width: 100%;
+    }
+    .image-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x ;
+      width: 250px;
+      height: 250px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      position: relative;
+      left: 15%; 
+    }
+    
+    
+    .doctor .row{
+      flex-flow: column;
+  }
+
+  .doctor .row .content{
+      text-align: center;
+  }
+
+  .doctor .row .images img{
+      width: 100%;
+  }
+
+  .patient .container {
+  
+    width: 250px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .footer .box {
+    
+    color: var(--wight);
+    margin-left: 10px;
+    width: 120px;
+  }
+  .footer .box a{
+    font-size: 1.8rem;
+    color: var(--wight);
+    margin-left: 10px;  
+}
+  .footer .box .logo1{
+    font-size: 1.9rem;
+    color: var(--wight);
+    margin-left: 1px; 
+  }
+  .footer-logo{
+    width: 100px;
+    height: 100px;
+  }
+  }
+  

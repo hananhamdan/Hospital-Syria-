@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Syria - Patients </title>
+
+    <!-- font awesome cdn link  -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- custom css file link  -->
+     
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+    <!-- header navbar section start  -->
+
+    <header>
+            
+        <!-- logo name  -->
+        <div class="logo-container">
+            <a href="home.html"><img src="./images/logo.png" alt="Website Logo" class="logo"></a>
+            <a  href="home.html" class="logo" ><span>H</span>ospital <span>S</span>yria </a>
+        </div>
+        <!-- navbar link  -->
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">home</a></li>
+                <li><a href="doctor.html">doctor</a></li>
+                <li><a href="ambulance.html">ambulance</a></li>
+                <li><a href="Patients.html">Patients</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- header navbar section end  -->
+
+    <!-- home section start  -->
+
+    <section id="patient" class="patient">
+
+        <div class="row">
+            
+            <!-- home images  -->
+            
+
+            <!-- home heading  -->
+          
+        <div class="container" dir="rtl">
+           
+        
+            <h1>إدخال بيانات المريض</h1>
+            <form id="patientForm">
+              <label for="patientId" >رقم المريض:</label>
+              <input type="text" id="patientId" required>
+          
+              <label for="patientName">اسم المريض:</label>
+              <input type="text" id="patientName" required>
+          
+              <label for="patientCondition">نوع المرض:</label>
+              <select id="patientCondition" required>
+                <option value="" disabled selected>اختر نوع المرض</option>
+                <option value="قلبية">قلبية</option>
+                <option value="داخلية">داخلية</option>
+                <option value="هضمية">هضمية</option>
+                <option value="عينية">عينية</option>
+                <option value="عصبية">عصبية</option>
+              </select>
+          
+              <button type="button" onclick="addPatient()">إضافة البيانات</button>
+            </form>
+          
+            <button type="button" onclick="toggleData()">إظهار/إخفاء البيانات</button>
+          
+            <table class="data-table hidden" id="patientData">
+              <thead>
+                <tr>
+                  <th>رقم المريض</th>
+                  <th>اسم المريض</th>
+                  <th>نوع المرض</th>
+                  <th> حذف</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+
+
+
+    </section>
+    <section class="footer">
+
+        <div class="box">
+            
+            <a href="home.html"><h2 class="logo1"><span>H</span>ospital <span>S</span>yria</h2></a>
+            <a href="home.html" id="logo-a"><img src="./images/logo.png" alt="Website Logo" class="footer-logo"></a>
+   
+            </div>
+
+        <div class="box">
+            <h2 class="logo1"><span>S</span>hare</h2>
+
+            <a href="#">facebook</a>
+            <a href="#">twitter</a>
+            <a href="#">instagram</a>
+        </div>
+
+        <div class="box">
+            <h2 class="logo1"><span>L</span>inks</h2>
+            <li><a href="home.html">home</a></li>
+                <li><a href="doctor.html">doctor</a></li>
+                <li><a href="ambulance.html">ambulance</a></li>
+                <li><a href="Patients.html">Patients</a></li>
+        </div>
+
+
+        <h1 class="credit"> all right reserved.</h1>
+    </section>
+
+
+    <!-- footer section end  -->
+    
+
+
+
+
+    <!-- jquery cdn link  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- custom js file link  -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
